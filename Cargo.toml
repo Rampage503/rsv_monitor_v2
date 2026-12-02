@@ -1,0 +1,16 @@
+[package]
+name = "rsv_monitor_v2"
+version = "0.1.0"
+edition = "2024"
+authors = ["Rampage503"]
+description = "Monitor flotante de CPU, GPU, RAM y FPS para Windows"
+license-file = "LICENSE"
+readme = "README.md"
+
+[dependencies]
+eframe = "0.38.0"
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde_json = "1.0.154"
+sysinfo = "0.40.5"
+ureq = "3.5.2"
+windows = { version = "0.101.0", features = ["Win32_Foundation", "Win32_System_Memory", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
