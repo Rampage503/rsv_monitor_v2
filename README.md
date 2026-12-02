@@ -2,7 +2,6 @@
 
 ![Logo de RSV Monitor](assets/rsv-monitor-logo.png)
 
-<img width="2048" height="1152" alt="file332 (2)" src="https://github.com/user-attachments/assets/4c821697-16c1-4640-bae5-f5d562f7ae5a" />
 <img width="2048" height="1152" alt="file3333" src="https://github.com/user-attachments/assets/5d87d08d-11ba-4b98-92fe-71c297315b23" />
 
 
